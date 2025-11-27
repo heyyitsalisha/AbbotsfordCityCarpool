@@ -1,0 +1,46 @@
+{
+  "short_name": "City Carpool",
+  "name": "Abbotsford City Carpool",
+  "description": "Connect with your community, share rides, and build friendships in Abbotsford.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2E7D32",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "categories": ["transportation", "social", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Offer a Ride",
+      "short_name": "Offer",
+      "description": "Post a new ride offer",
+      "url": "/offer-ride",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Request a Ride",
+      "short_name": "Request",
+      "description": "Request a ride",
+      "url": "/request-ride",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    }
+  ]
+}
