@@ -14,8 +14,8 @@
  */
 
 import React, { useState } from 'react';
-import { FiChevronDown, FiChevronUp, FiExternalLink, FiCheck } from 'react-icons/fi';
-import { FaCar, FaLeaf, FaUniversity, FaHandshake, FaBalanceScale, FaDollarSign, FaServer, FaChartLine } from 'react-icons/fa';
+import { FiChevronDown, FiChevronUp, FiCheck } from 'react-icons/fi';
+import { FaCar, FaLeaf, FaHandshake, FaBalanceScale, FaDollarSign, FaServer, FaChartLine } from 'react-icons/fa';
 
 export default function About() {
   const [expandedSection, setExpandedSection] = useState('problem');

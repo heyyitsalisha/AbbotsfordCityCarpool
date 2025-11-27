@@ -51,6 +51,7 @@ export default function Signup() {
   const [photoFile, setPhotoFile] = useState(null);
   const [photoPreview, setPhotoPreview] = useState(null);
   const [idFile, setIdFile] = useState(null);
+  // eslint-disable-next-line no-unused-vars
   const [idPreview, setIdPreview] = useState(null);
 
   const photoInputRef = useRef(null);

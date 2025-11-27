@@ -10,14 +10,13 @@
  */
 
 import React, { useState, useEffect, useRef } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 import { 
   FiSend, 
   FiArrowLeft,
   FiCheck,
   FiCheckCircle,
-  FiMoreVertical,
   FiPhone,
   FiInfo
 } from 'react-icons/fi';
@@ -25,14 +24,12 @@ import { FaGraduationCap } from 'react-icons/fa';
 
 export default function Messages() {
   const { conversationId } = useParams();
-  const navigate = useNavigate();
   const { 
     getUserConversations, 
     getConversationMessages, 
     sendMessage,
     markMessagesAsRead,
-    demoUserId,
-    getDemoProfile
+    demoUserId
   } = useAuth();
 
   const [selectedConvo, setSelectedConvo] = useState(conversationId || null);

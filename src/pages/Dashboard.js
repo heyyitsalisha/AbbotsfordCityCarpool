@@ -11,7 +11,7 @@
  * - Active rides
  */
 
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 import { 
@@ -19,7 +19,6 @@ import {
   FiSearch, 
   FiUsers, 
   FiMessageSquare,
-  FiMapPin,
   FiClock,
   FiArrowRight,
   FiCheck,

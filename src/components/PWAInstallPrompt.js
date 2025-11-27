@@ -8,7 +8,7 @@
  */
 
 import React from 'react';
-import { FiX, FiSmartphone, FiDownload } from 'react-icons/fi';
+import { FiX, FiDownload } from 'react-icons/fi';
 import { FaCar } from 'react-icons/fa';
 
 export default function PWAInstallPrompt({ onInstall, onDismiss }) {

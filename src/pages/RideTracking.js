@@ -10,15 +10,14 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
-import { FiPhone, FiMessageSquare, FiMapPin, FiClock, FiUser } from 'react-icons/fi';
+import { useNavigate } from 'react-router-dom';
+import { FiPhone, FiMessageSquare, FiMapPin, FiClock } from 'react-icons/fi';
 import { FaCar } from 'react-icons/fa';
 
 export default function RideTracking() {
-  const { rideId } = useParams();
   const navigate = useNavigate();
-  const [rideStatus, setRideStatus] = useState('en_route'); // en_route, arriving, completed
-  const [eta, setEta] = useState(12); // minutes
+  const [rideStatus, setRideStatus] = useState('en_route');
+  const [eta, setEta] = useState(12);
 
   // Simulate ETA countdown
   useEffect(() => {

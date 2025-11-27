@@ -9,7 +9,7 @@
 
 import React, { useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
-import { FiMapPin, FiCalendar, FiClock, FiUsers, FiCheck, FiFilter } from 'react-icons/fi';
+import { FiMapPin, FiCalendar, FiClock, FiUsers, FiCheck } from 'react-icons/fi';
 import { FaCar, FaGraduationCap } from 'react-icons/fa';
 import { toast } from 'react-toastify';
 

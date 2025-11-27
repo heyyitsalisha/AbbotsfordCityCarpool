@@ -18,12 +18,10 @@ import {
   FiUsers, 
   FiShield, 
   FiMapPin, 
-  FiMessageCircle,
   FiArrowRight,
-  FiCheck,
-  FiDollarSign
+  FiCheck
 } from 'react-icons/fi';
-import { FaCar, FaLeaf, FaUniversity, FaHandHoldingHeart } from 'react-icons/fa';
+import { FaLeaf, FaUniversity, FaHandHoldingHeart } from 'react-icons/fa';
 
 export default function Landing() {
   const { currentUser, isDemoMode } = useAuth();

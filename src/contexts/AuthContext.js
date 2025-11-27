@@ -23,13 +23,8 @@ import {
   setDoc, 
   getDoc, 
   collection, 
-  onSnapshot,
-  query,
-  where,
-  orderBy,
   addDoc,
   updateDoc,
-  deleteDoc,
   serverTimestamp 
 } from 'firebase/firestore';
 import { auth, db } from '../services/firebase';
@@ -788,8 +783,6 @@ export function AuthProvider({ children }) {
   // ============================================
 
   async function sendGift(toUserId, amount, giftType) {
-    const userId = isDemoMode ? demoUserId : currentUser?.uid;
-    
     // Deduct from sender (in a real app, this would process payment)
     // Add to receiver
     if (isDemoMode && DEMO_PROFILES[toUserId]) {

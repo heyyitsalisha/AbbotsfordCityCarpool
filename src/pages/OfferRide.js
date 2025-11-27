@@ -66,12 +66,6 @@ export default function OfferRide() {
     return new Date().toISOString().split('T')[0];
   };
 
-  const getMinTime = () => {
-    const now = new Date();
-    now.setMinutes(now.getMinutes() + 10);
-    return now.toTimeString().slice(0, 5);
-  };
-
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
     setFormData(prev => ({

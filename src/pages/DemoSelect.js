@@ -11,7 +11,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
-import { FiCheck, FiStar, FiMapPin, FiArrowRight } from 'react-icons/fi';
+import { FiCheck, FiStar, FiArrowRight } from 'react-icons/fi';
 import { FaGraduationCap, FaCar } from 'react-icons/fa';
 import { toast } from 'react-toastify';
 

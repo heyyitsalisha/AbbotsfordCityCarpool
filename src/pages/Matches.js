@@ -23,7 +23,7 @@ import {
   FiStar,
   FiFilter
 } from 'react-icons/fi';
-import { FaCar, FaGraduationCap } from 'react-icons/fa';
+import { FaGraduationCap } from 'react-icons/fa';
 import { toast } from 'react-toastify';
 
 export default function Matches() {
